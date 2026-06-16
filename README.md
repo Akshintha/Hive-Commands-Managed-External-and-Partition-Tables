@@ -1,0 +1,1 @@
+# Hive-Commands-Managed-External-and-Partition-Tables
